@@ -1,0 +1,55 @@
+﻿no,category,keyword_ko,query_en,term_group
+1,BGI·NbS·저영향개발,자연기반해법,"""nature-based solution*"" OR ""NbS""",A
+2,BGI·NbS·저영향개발,그린인프라,"""green infrastructure""",A
+3,BGI·NbS·저영향개발,블루인프라,"""blue infrastructure""",A
+4,BGI·NbS·저영향개발,블루그린인프라,"""blue-green infrastructure"" OR ""blue green infrastructure""",A
+5,BGI·NbS·저영향개발,녹색인프라,"""green infrastructure""",A
+6,BGI·NbS·저영향개발,청색인프라,"""blue infrastructure""",A
+7,BGI·NbS·저영향개발,녹색청색인프라,"""blue-green infrastructure""",A
+8,BGI·NbS·저영향개발,저영향개발,"""low impact development"" OR ""LID""",A
+9,BGI·NbS·저영향개발,스펀지도시,"""sponge city"" OR ""sponge cities""",A
+10,BGI·NbS·저영향개발,투수성,"""permeable pavement*"" OR ""permeab*""",A
+11,BGI·NbS·저영향개발,불투수,"""impervious surface*""",A
+12,BGI·NbS·저영향개발,생태계서비스,"""ecosystem service*""",A
+13,BGI·NbS·저영향개발,SUDS,"""sustainable urban drainage*"" OR ""SUDS"" OR ""SuDS""",A
+14,BGI·NbS·저영향개발,BMP,"""best management practice*"" OR ""BMP""",A
+15,BGI·NbS·저영향개발,WSUD,"""water sensitive urban design"" OR ""WSUD""",A
+16,BGI·NbS·저영향개발,IUWM,"""integrated urban water management"" OR ""IUWM""",A
+17,BGI·NbS·저영향개발,생태인프라,"""ecological infrastructure""",A
+18,물관리·생태,물환경,"""water environment""",B
+19,물관리·생태,물순환,"""water cycle"" OR ""hydrologic* cycle""",B
+20,물관리·생태,물관리,"""water management""",B
+21,물관리·생태,물재이용,"""water reuse"" OR ""water recycling""",B
+22,물관리·생태,수자원,"""water resource*""",B
+23,물관리·생태,수질,"""water quality""",B
+24,물관리·생태,지하수,"""groundwater""",B
+25,물관리·생태,빗물,"""rainwater""",B
+26,물관리·생태,우수관리,"""stormwater management""",B
+27,물관리·생태,재생수,"""reclaimed water"" OR ""recycled water""",B
+28,물관리·생태,유역,"""watershed"" OR ""river basin""",B
+29,물관리·생태,호소,"""lake*"" OR ""reservoir*""",B
+30,물관리·생태,하천,"""river*"" OR ""stream*""",B
+31,물관리·생태,수변,"""riparian""",B
+32,물관리·생태,수생태,"""aquatic ecosystem*""",B
+33,물관리·생태,연안,"""coastal zone*"" OR ""coastal area*""",B
+34,물관리·생태,습지,"""wetland*""",B
+35,물관리·생태,생물다양성,"""biodiversity""",B
+36,물관리·생태,자연환경,"""natural environment""",B
+37,완화·탄소중립,기후변화,"""climate change""",B
+38,완화·탄소중립,온실가스,"""greenhouse gas*"" OR ""GHG""",B
+39,완화·탄소중립,탄소,"""carbon""",B
+40,완화·탄소중립,블루카본,"""blue carbon""",B
+41,완화·탄소중립,도시열섬,"""urban heat island*"" OR ""UHI""",B
+42,완화·탄소중립,녹지,"""green space*""",B
+43,완화·탄소중립,도시숲,"""urban forest*""",B
+44,완화·탄소중립,폭염,"""heatwave*"" OR ""heat wave*""",B
+45,기후적응·방재,기후위기,"""climate crisis""",B
+46,기후적응·방재,홍수,"""flood*""",B
+47,기후적응·방재,침수,"""inundation""",B
+48,기후적응·방재,가뭄,"""drought*""",B
+49,기후적응·방재,강우유출,"""rainfall runoff""",B
+50,기후적응·방재,우수유출,"""stormwater runoff""",B
+51,기후적응·방재,비점오염,"""nonpoint source pollution"" OR ""non-point source pollution""",B
+52,기후적응·방재,저류,"""detention"" OR ""retention basin*""",B
+53,기후적응·방재,유역관리,"""watershed management""",B
+54,기후적응·방재,녹화,"""greening""",B
