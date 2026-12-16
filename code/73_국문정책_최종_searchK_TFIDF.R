@@ -1,0 +1,12 @@
+# 73. 국문 정책 최종 코퍼스(63건) searchK 진단(그림 3-4) + TF-IDF 상위 200(그림 4-3 워드클라우드) (2026-11-25)
+suppressPackageStartupMessages({ library(stm); library(quanteda) })
+BASE <- "PROJECT_ROOT/STM_분석"; OUT <- file.path(BASE, "결과_국문정책_최종")
+out <- readRDS(file.path(OUT, "kr_policy_out.rds")); out$meta$year <- as.numeric(out$meta$year); out$meta$source <- as.factor(out$meta$source)
+src <- readLines(file.path(BASE, "코드/32_S4_TFIDF_검증.R")); eval(parse(text = src[grep("^top200_kr", src):(grep("^top200_en", src) - 1)]))
+tf <- top200_kr(file.path(BASE, "데이터/카테고리분리_국문정책_STM입력_v3_관련성제외.csv"))
+write.csv(tf, file.path(OUT, "s3_top200_kr_policy.csv"), row.names = FALSE); print(head(tf, 15))
+set.seed(42)
+kres <- searchK(out$documents, out$vocab, K = c(4, 6, 8, 10, 12), prevalence = ~ source + s(year), data = out$meta,
+                init.type = "Spectral", gamma.prior = "L1", verbose = FALSE)
+d <- as.data.frame(lapply(kres$results, unlist)); write.csv(d, file.path(OUT, "kr_policy_searchK_diag.csv"), row.names = FALSE)
+print(d[, c("K", "exclus", "semcoh", "heldout", "residual")])
