@@ -2,7 +2,7 @@
 
 블루-그린 인프라(BGI)의 기후변화 적응·완화 담론구조를 텍스트 마이닝과 구조적 토픽모형(STM)으로 분석한 석사학위논문의 분석 코드, 분석 문헌 목록, 토픽 코딩표입니다.
 
-> 신은지 (2026). 블루-그린 인프라의 기후변화 적응·완화 담론구조: 텍스트 마이닝과 구조적 토픽모형(STM)을 활용한 국내외 비교 분석. 서울시립대학교 국제도시과학대학원 석사학위논문.
+> 신은지 (2026). 블루-그린 인프라의 기후변화 적응·완화 담론구조: 텍스트 마이닝과 구조적 토픽모형(STM)을 활용한 국내외 비교 분석. 서울시립대학교 국제도시과학전문대학원 국제개발협력학과 석사학위논문.
 >
 > Shin, E. (2026). *Climate Change Adaptation and Mitigation Discourse in Blue-Green Infrastructure: A Text-Mining and Structural Topic Model Analysis.* Master's thesis, University of Seoul.
 
