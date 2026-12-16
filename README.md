@@ -51,7 +51,7 @@
 ## 인용
 
 ```
-신은지, 2026, 블루-그린 인프라 기후변화 적응·완화 담론분석 코드 및 문헌 목록(bgi-discourse-stm), GitHub 저장소, https://github.com/[계정명]/bgi-discourse-stm
+신은지, 2026, 블루-그린 인프라 기후변화 적응·완화 담론분석 코드 및 문헌 목록(bgi-discourse-stm), GitHub 저장소, https://github.com/notfunnygram/bgi-discourse-stm
 ```
 
 ## 라이선스
